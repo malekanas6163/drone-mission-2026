@@ -41,11 +41,11 @@ while cap.isOpened():
     inference_time = time.time() - t1
     fps = 1 / inference_time
     
-    if detected something:
-        get lat, long
-        crop_frame = img[xyxy]
-        # send lat, long, crop_frame
-        save on pixhawk
+    # if detected something:
+    #     get lat, long
+    #     crop_frame = img[xyxy]
+    #     # send lat, long, crop_frame
+    #     save on pixhawk
     
     # Process detections
     r = results[0]
